@@ -838,3 +838,55 @@ h3 { font-size: clamp(1.1rem, 1.05rem + 0.3vw, 1.3rem); }
 .section--paper { background: var(--petrol-soft); }
 .section--dark { background: var(--petrol-deep); }
 .section--paper .q-card, .section--paper .pillars li, .section--paper .steps li { border-top-color: rgba(245, 245, 245, 0.2); }
+
+/* Loopbaan & opleidingen (profielpagina) */
+#ervaring-expertise + #loopbaan { padding-top: 0; }
+.cv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px clamp(32px, 5vw, 64px); }
+.cv__col h3 { margin: 0 0 6px; color: #fff; }
+.cv-list { list-style: none; margin: 0; padding: 0; }
+.cv-list li { margin: 0; padding: 14px 0; border-top: 1px solid rgba(245, 245, 245, 0.2); display: grid; gap: 2px; }
+.cv-list strong { font-weight: 600; color: #fff; }
+.cv-list span { color: rgba(245, 245, 245, 0.74); font-size: 0.94rem; line-height: 1.5; }
+.cv__note { margin: 14px 0 0; font-size: 0.9rem; color: rgba(245, 245, 245, 0.65); }
+@media (max-width: 760px) { .cv { grid-template-columns: 1fr; } }
+/* Korte credentials bij 'Opgericht door Kim Berger' op de homepage */
+.creds-chips { margin: 0.4rem 0 1.4rem; }
+
+/* ===== Aanscherpingen december: cijfers, synergiebeeld, vier vragen, mediation-scenario ===== */
+/* Rustiger intro- en kopregels */
+.lead { font-size: clamp(1rem, 0.97rem + 0.15vw, 1.06rem); }
+.hero h1 { font-size: clamp(2.2rem, 1.5rem + 2.4vw, 3.5rem); }
+.page-hero h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.1rem); }
+
+/* Cijferband onder de hero */
+.stats-band { padding-block: clamp(32px, 4.5vw, 52px); }
+.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px clamp(24px, 4vw, 48px); }
+.stats li { margin: 0; display: grid; gap: 4px; align-content: start; border-left: 2px solid var(--gold); padding-left: 18px; }
+.stats__num { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 1.6rem + 1.4vw, 2.8rem); line-height: 1; color: var(--gold); }
+.stats__label { font-family: var(--serif); font-weight: 400; font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem); line-height: 1.2; color: var(--gold); padding-top: 0.25em; }
+.stats span { color: rgba(245, 245, 245, 0.82); font-size: 0.95rem; line-height: 1.45; }
+@media (max-width: 760px) { .stats { grid-template-columns: 1fr; } }
+
+/* Synergiebeeld bij 'Over BESYN' */
+.synergy-visual { margin: 0; justify-self: center; width: min(100%, 380px); }
+.synergy-visual svg { width: 100%; height: auto; display: block; overflow: visible; }
+.synergy-visual .sv { stroke: rgba(245, 245, 245, 0.35); stroke-width: 1.2; mix-blend-mode: screen; }
+.synergy-visual .sv--mens { fill: rgba(220, 191, 87, 0.82); }
+.synergy-visual .sv--structuur { fill: rgba(24, 143, 139, 0.8); }
+.synergy-visual .sv--strategie { fill: rgba(245, 245, 245, 0.3); }
+.synergy-visual text { font-family: var(--serif); fill: #fff; text-anchor: middle; }
+.synergy-visual .sv-label { font-size: 21px; }
+.synergy-visual .sv-center { font-size: 19px; font-style: italic; fill: var(--petrol); font-weight: 600; }
+@media (max-width: 860px) { .synergy-visual { width: min(100%, 320px); margin-top: 8px; } }
+
+/* Vier vraagkaarten in 2 x 2 */
+.questions--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 620px) { .questions--four { grid-template-columns: 1fr; } }
+
+/* Mediation: geschetst voorbeeld en vier kaarten */
+.scenario p { color: rgba(245, 245, 245, 0.86); }
+.scenario p:first-child { font-family: var(--serif); font-size: clamp(1.08rem, 1rem + 0.35vw, 1.25rem); line-height: 1.6; color: #fff; }
+.scenario__note { font-size: 0.85rem; color: rgba(245, 245, 245, 0.6) !important; margin-top: 1rem; }
+.offers--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .offers--four { grid-template-columns: 1fr; } }
+.synergy-visual .sv-label--dark { fill: var(--petrol); }

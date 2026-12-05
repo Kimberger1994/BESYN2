@@ -27,6 +27,17 @@ document.addEventListener("DOMContentLoaded", function () {
     if (o && select.querySelector('option[value="' + o + '"]')) select.value = o;
   }
 
+  // Duidelijke onderwerpregel in de e-mailmelding van Netlify, bijv. "Nieuw bericht via besyn.nl: Zakelijke mediation"
+  var mailOnderwerp = document.getElementById("mail-onderwerp");
+  if (select && mailOnderwerp) {
+    var zetOnderwerp = function () {
+      var keuze = select.options[select.selectedIndex];
+      mailOnderwerp.value = "Nieuw bericht via besyn.nl" + (keuze ? ": " + keuze.text : "");
+    };
+    zetOnderwerp();
+    select.addEventListener("change", zetOnderwerp);
+  }
+
   // Ontbrekende foto's netjes verbergen (het vlak blijft in huisstijlkleur staan)
   var imgs = document.querySelectorAll(".media img, .drop img");
   function hide(img) { if (img.parentNode) img.parentNode.classList.add("is-empty"); }

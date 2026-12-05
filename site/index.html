@@ -29,8 +29,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=ebeb249af7">
-<script src="/assets/js/main.js?v=854f4ca91f"></script>
+<link rel="stylesheet" href="/assets/css/style.css?v=7c5d07c074">
+<script src="/assets/js/main.js?v=b3f9a9e7d9"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -138,6 +138,10 @@
    "givenName": "Kim",
    "familyName": "Berger",
    "jobTitle": "Executive coach en mediator",
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universiteit van Amsterdam"
+   },
    "description": "Kim Berger (MSc Bedrijfskunde) is executive coach en mediator in Utrecht, oprichter van BESYN en partner bij HUMA Advisory, met acht jaar ervaring in fusies en overnames en strategie. Als director bij Exit Ready begeleidde zij ondernemers bij bedrijfsoverdracht, loslaten en generatiewissels.",
    "url": "https://www.besyn.nl/kim-berger/",
    "image": "https://www.besyn.nl/images/kim-berger-portret.jpg",
@@ -227,7 +231,7 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="BESYN, naar de homepage">
-      <img src="/images/besyn-logo-wit.png?v=6a2bbbd82d" alt="BESYN" width="150" height="31">
+      <img src="/images/besyn-logo-wit.png?v=da3ae3602a" alt="BESYN" width="150" height="31">
     </a>
     <nav class="nav" aria-label="Hoofdmenu">
       <ul class="nav__list">
@@ -250,24 +254,43 @@
     </div>
     <figure class="hero__media">
       <div class="drop">
-        <img src="/images/besyn-executive-coaching.jpg?v=6d5f9dc91b" alt="Executive coaching bij BESYN: Kim Berger in gesprek met een ondernemer" width="880" height="880" fetchpriority="high">
+        <img src="/images/besyn-executive-coaching.jpg?v=f074955364" alt="Executive coaching bij BESYN: Kim Berger in gesprek met een ondernemer" width="880" height="880" fetchpriority="high">
       </div>
       <figcaption class="hero__badge"><strong>Kim Berger, MSc</strong>Executive coach &amp; mediator · oprichter van BESYN</figcaption>
     </figure>
   </div>
 </section>
 
+<section class="section section--tight section--paper stats-band" aria-label="Kim Berger in het kort">
+  <div class="container">
+    <ul class="stats">
+      <li><strong class="stats__num">40+</strong><span>ondernemers begeleid bij coachingsvraagstukken</span></li>
+      <li><strong class="stats__num">8 jaar</strong><span>ervaring in fusies, overnames en strategie</span></li>
+      <li><strong class="stats__label">Werkt samen met</strong><span>Grant Thornton, Marktlink en HUMA Advisory</span></li>
+    </ul>
+  </div>
+</section>
 
 <section class="section" aria-labelledby="besyn-title">
   <div class="container">
-    <div class="split split--top">
+    <div class="split">
       <div class="reveal">
         <p class="eyebrow">Over BESYN</p>
         <h2 id="besyn-title">Prestaties aan de top zijn zelden <em>alleen een kwestie van strategie.</em></h2>
+        <p class="lead">BESYN is een praktijk voor executive coaching en zakelijke mediation in Utrecht. De koers is vaak helder, maar de uitvoering stokt: besluiten blijven liggen en de samenwerking in de top kost energie. Kim maakt zichtbaar wat er speelt en vertaalt inzicht naar ander gedrag.</p>
       </div>
-      <div class="definition reveal">
-        <p><strong>BESYN is een praktijk voor executive coaching en zakelijke mediation in Utrecht.</strong> De koers is vaak helder, maar de uitvoering stokt: besluiten blijven liggen en de samenwerking in de top kost energie. Kim maakt zichtbaar wat er speelt en vertaalt inzicht naar ander gedrag.</p>
-      </div>
+      <figure class="synergy-visual reveal">
+        <svg viewBox="0 0 400 344" role="img" aria-labelledby="synergie-svg-titel">
+          <title id="synergie-svg-titel">Mens, structuur en strategie komen samen in synergie</title>
+          <path class="sv sv--mens" d="M140,20 A100,100 0 0 1 240,120 A100,100 0 0 1 140,220 L40,220 L40,120 A100,100 0 0 1 140,20 Z"/>
+          <path class="sv sv--structuur" d="M260,20 L360,20 L360,120 A100,100 0 0 1 260,220 A100,100 0 0 1 160,120 A100,100 0 0 1 260,20 Z"/>
+          <path class="sv sv--strategie" d="M200,124 A100,100 0 0 1 300,224 L300,324 L200,324 A100,100 0 0 1 100,224 A100,100 0 0 1 200,124 Z"/>
+          <text x="104" y="104" class="sv-label sv-label--dark">Mens</text>
+          <text x="296" y="104" class="sv-label">Structuur</text>
+          <text x="200" y="290" class="sv-label">Strategie</text>
+          <text x="200" y="182" class="sv-center">synergie</text>
+        </svg>
+      </figure>
     </div>
     <ul class="pillars mt-2">
       <li class="reveal">
@@ -294,11 +317,11 @@
       <h2 id="vragen-title">Waarvoor ondernemers <em>Kim inschakelen</em></h2>
       <p class="lead">Herken je een van deze vragen?</p>
     </div>
-    <ul class="questions">
+    <ul class="questions questions--four">
       <li class="reveal"><article class="q-card">
         <p class="q-card__theme">Leiderschap &amp; positie</p>
         <h3 class="q-card__q">“Hoe vergroot ik mijn impact als leider, zonder harder te worden?”</h3>
-        <p class="q-card__a">Positie innemen, richting geven en grenzen stellen op een manier die past bij jouw stijl en je organisatie.</p>
+        <p class="q-card__a">Positie innemen, richting geven en grenzen stellen op een manier die past bij jouw stijl, ook als de druk hoog is.</p>
       </article></li>
       <li class="reveal"><article class="q-card">
         <p class="q-card__theme">Besluitvorming</p>
@@ -312,18 +335,8 @@
       </article></li>
       <li class="reveal"><article class="q-card">
         <p class="q-card__theme">Samenwerking in de top</p>
-        <h3 class="q-card__q">“Hoe maken we de samenwerking tussen aandeelhouders en directie weer werkbaar?”</h3>
-        <p class="q-card__a">Spanningen in de top bespreekbaar maken voordat ze de onderneming schaden.</p>
-      </article></li>
-      <li class="reveal"><article class="q-card">
-        <p class="q-card__theme">Belastbaarheid</p>
-        <h3 class="q-card__q">“Hoe houd ik overzicht en energie als de druk structureel hoog is?”</h3>
-        <p class="q-card__a">Duurzaam presteren: sturen vanuit overzicht in plaats van vanuit reflex.</p>
-      </article></li>
-      <li class="reveal"><article class="q-card">
-        <p class="q-card__theme">Teameffectiviteit</p>
-        <h3 class="q-card__q">“Hoe maak ik van mijn MT een team dat besluit en uitvoert?”</h3>
-        <p class="q-card__a">Vertrouwen, open gesprek en eenduidige afspraken in het managementteam.</p>
+        <h3 class="q-card__q">“Hoe maken we de samenwerking in de top weer werkbaar?”</h3>
+        <p class="q-card__a">Spanningen tussen aandeelhouders, directie of MT bespreekbaar maken, zodat er weer besloten en uitgevoerd wordt.</p>
       </article></li>
     </ul>
   </div>
@@ -365,12 +378,12 @@
 <section class="section section--paper" aria-labelledby="werkwijze-title">
   <div class="container split">
     <div class="media media--landscape reveal">
-      <img src="/images/kim-berger-werkwijze.jpg?v=ce12bd6db6" alt="Coachgesprek van BESYN aan tafel" width="1080" height="720" loading="lazy">
+      <img src="/images/kim-berger-werkwijze.jpg?v=1e349dc167" alt="Coachgesprek van BESYN aan tafel" width="1080" height="720" loading="lazy">
     </div>
     <div class="reveal">
       <p class="eyebrow">Werkwijze</p>
       <h2 id="werkwijze-title">Zakelijk onderlegd. <em>Psychologisch scherp.</em></h2>
-      <p>Coaching bij Kim is geen vrijblijvend gesprek. Je werkt aan doelen die je vooraf vaststelt, met aandacht voor wat zichtbaar is én voor de patronen eronder. Direct waar het moet, altijd respectvol.</p>
+      <p>Coaching bij Kim is doelgericht: je werkt aan doelen die je vooraf vastlegt, met aandacht voor wat zichtbaar is én voor de patronen eronder. Direct waar het moet, altijd respectvol.</p>
       <ul class="principles">
         <li>
           <span class="principles__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 16V9"/><path d="M11 16V5"/><path d="M16 16v-4"/><path d="M20 16V8"/></svg></span>
@@ -394,7 +407,7 @@
 
 <section class="section belief-band" aria-label="Kernovertuiging van BESYN">
   <div class="belief-band__bg">
-    <img src="/images/kim-berger-hei.jpg?v=52b26de75e" alt="Kim Berger met haar hond op de hei" width="2160" height="1080" loading="lazy">
+    <img src="/images/kim-berger-hei.jpg?v=ea47138adc" alt="Kim Berger met haar hond op de hei" width="2160" height="1080" loading="lazy">
   </div>
   <div class="container">
   <figure class="belief reveal">
@@ -438,12 +451,18 @@
   <div class="container split split--wide-left">
     <div class="reveal">
       <p class="eyebrow">Opgericht door Kim Berger</p>
-      <h2 id="over-title">Achtergrond in M&amp;A. <em>Focus op leiderschap.</em></h2>
-      <p>BESYN is opgericht door Kim Berger (MSc Bedrijfskunde), executive coach en mediator. Zij werkte acht jaar in fusies, overnames en strategie en begeleidde als director bij Exit Ready veel ondernemers bij het loslaten van hun bedrijf en bij generatiewissels. Die combinatie van zakelijke kennis, psychologisch inzicht en levenservaring is de basis van BESYN.</p>
+      <h2 id="over-title">Van de dealtafel <em>naar de directiekamer</em></h2>
+      <p>Kim Berger werkte acht jaar in fusies, overnames en strategie. Aan de dealtafel zag ze steeds opnieuw dat de waarde van een transactie of groeiplan afhangt van de mensen die de beslissingen nemen: hoe zij kiezen, samenwerken en omgaan met druk, verandering en verlies van controle. Als director bij Exit Ready begeleidde ze veel ondernemers bij het loslaten van hun bedrijf en bij generatiewissels.</p>
+      <p>Daardoor kent ze de wereld van ondernemers van binnenuit. Je hoeft haar niet uit te leggen wat een overname, een conflict tussen aandeelhouders of een opvolging met mensen doet. Zo gaat het gesprek snel over wat er werkelijk speelt.</p>
+      <ul class="chips creds-chips" aria-label="Opleiding van Kim Berger">
+        <li>MSc Bedrijfskunde</li>
+        <li>Opleiding zakelijk coachen</li>
+        <li>Mediation (in opleiding)</li>
+      </ul>
       <p class="link-row"><a class="text-link" href="/kim-berger/">Lees het profiel van Kim Berger</a> <a class="text-link" href="/kim-berger/#ervaring-expertise">Ervaring &amp; expertise</a></p>
     </div>
     <div class="media media--portrait reveal">
-      <img src="/images/kim-berger-profiel.jpg?v=1fc44c9bd3" alt="Kim Berger, oprichter van BESYN, aan het werk" width="882" height="1102" loading="lazy">
+      <img src="/images/kim-berger-profiel.jpg?v=e7ef642679" alt="Kim Berger, oprichter van BESYN, aan het werk" width="882" height="1102" loading="lazy">
     </div>
   </div>
 </section>
@@ -477,7 +496,7 @@
   <div class="container footer__grid">
     <div class="footer__brand">
       <a class="brand" href="/" aria-label="BESYN, naar de homepage">
-        <img src="/images/besyn-logo-wit.png?v=6a2bbbd82d" alt="BESYN" width="150" height="31" loading="lazy">
+        <img src="/images/besyn-logo-wit.png?v=da3ae3602a" alt="BESYN" width="150" height="31" loading="lazy">
       </a>
       <p>Executive coaching en zakelijke mediation voor ondernemers, DGA's en directies. Opgericht door Kim Berger.</p>
       <p class="footer__claim">Mens, structuur, strategie<br><em>– in synergie</em></p>
